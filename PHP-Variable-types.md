@@ -56,6 +56,7 @@ This is useful when you want to retrieve value of a constant, but you do not kno
    echo constant("MINSIZE"); // same thing as the previous line
 ?>
 php
+```
 
 Only scalar data (boolean, integer, float and string) can be contained in constants.
 
