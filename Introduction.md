@@ -64,3 +64,7 @@ In order to develop and run PHP Web pages three vital components need to be inst
 **Database** − PHP will work with virtually all database software, including Oracle and Sybase but most commonly used is freely available MySQL database. Download MySQL for free here − https://www.mysql.com/downloads/
 
 **PHP Parser** − In order to process PHP script instructions a parser must be installed to generate HTML output that can be sent to the Web Browser. This tutorial will guide you how to install PHP parser on your computer.
+
+
+**NOTE : You can't run PHP  in .html file because the server does not  recognize that as a valid PHP extension unless you tell it to.** 
+**But we can  run PHP in .html  file by  creating a .htaccess file in your root web directory and add  this  line to it.**
