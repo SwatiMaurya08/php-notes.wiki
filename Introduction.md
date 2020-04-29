@@ -45,3 +45,12 @@ Five important characteristics make PHP's practical nature possible −
 
 7. It can encrypt data.
 
+
+All PHP code must be included inside one of the three special markup tags ATE are recognised by the PHP Parser.
+```php
+<?php PHP code goes here ?>
+
+<?    PHP code goes here ?>
+
+<script language = "php"> PHP code goes here </script>
+```
