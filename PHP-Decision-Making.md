@@ -7,6 +7,17 @@ The if, elseif ...else and switch statements are used to take decision based on 
 3. **if...elseif...else statement** - executes different codes for more than two conditions.
 4. **switch statement** - selects one of many blocks of code to be executed.
 
+### The IF Statement
+
+The if statement executes some code if one condition is true.
+
+**Syntax**
+```php
+if (condition) {
+    code to be executed if condition is true;
+}
+```
+
 ### The If...Else Statement
 
 If you want to execute some code if a condition is true and another code if a condition is false, use the if....else statement.
