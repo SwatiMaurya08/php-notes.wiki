@@ -1,1 +1,1 @@
-Welcome to the php-notes wiki!
+1. [Introduction](https://github.com/SwatiMaurya08/php-notes/wiki/Introduction)
