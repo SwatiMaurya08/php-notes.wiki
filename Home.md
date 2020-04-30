@@ -3,3 +3,5 @@
 3. [Variables](https://github.com/SwatiMaurya08/php-notes/wiki/PHP-Variable-types)
 4. [Echo and Print](https://github.com/SwatiMaurya08/php-notes/wiki/PHP-echo-and-print-Statements)
 5. [Decision Making](https://github.com/SwatiMaurya08/php-notes/wiki/PHP-Decision-Making)
+6. [Loops](https://github.com/SwatiMaurya08/php-notes/wiki/Loops-in-PHP)
+
