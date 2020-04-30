@@ -12,4 +12,16 @@ There are three different kind of arrays and each array value is accessed using 
 
 **NOTE **− Built-in array functions is given in function reference PHP Array Functions
 
+### Associative Arrays
+
+The associative arrays are very similar to numeric arrays in term of functionality but they are different in terms of their index. Associative array will have their index as string so that you can establish a strong association between key and values.
+
+To store the salaries of employees in an array, a numerically indexed array would not be the best choice. Instead, we could use the employees names as the keys in our associative array, and the value would be their respective salary.
+
+**NOTE** − Don't keep associative array inside double quote while printing otherwise it would not return any value.
+
+### Multidimensional Arrays
+
+A multi-dimensional array each element in the main array can also be an array. And each element in the sub-array can be an array, and so on. Values in the multi-dimensional array are accessed using multiple index.
+
 
