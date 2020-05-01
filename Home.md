@@ -5,4 +5,6 @@
 5. [Decision Making](https://github.com/SwatiMaurya08/php-notes/wiki/PHP-Decision-Making)
 6. [Loops](https://github.com/SwatiMaurya08/php-notes/wiki/Loops-in-PHP)
 7. [Arrays](https://github.com/SwatiMaurya08/php-notes/wiki/Arrays-in-PHP)
+8. [Strings](https://github.com/SwatiMaurya08/php-notes/wiki/Strings-in-PHP)
+
 
