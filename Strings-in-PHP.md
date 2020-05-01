@@ -2,7 +2,7 @@
 
 They are sequences of characters, like "PHP supports string operations".
 
-**NOTE **− Built-in string functions is given in function reference PHP String Functions
+**NOTE** − Built-in string functions is given in function reference PHP String Functions
 
 Following are valid examples of string
 
