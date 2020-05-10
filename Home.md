@@ -8,5 +8,4 @@
 8. [Strings](https://github.com/SwatiMaurya08/php-notes/wiki/Strings-in-PHP)
 9. [Web Concepts](https://github.com/SwatiMaurya08/php-notes/wiki/Web-Concepts-in-php)
 10. [File Inclusion](https://github.com/SwatiMaurya08/php-notes/wiki/File-Inclusion-in-php)
-
-
+11. [Functions](https://github.com/SwatiMaurya08/php-notes/wiki/Functions-in-php)
