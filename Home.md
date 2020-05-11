@@ -10,3 +10,4 @@
 10. [File Inclusion](https://github.com/SwatiMaurya08/php-notes/wiki/File-Inclusion-in-php)
 11. [Functions](https://github.com/SwatiMaurya08/php-notes/wiki/Functions-in-php)
 12. [Form Handling]()
+13. [PHP OOPs](https://github.com/SwatiMaurya08/php-notes/wiki/PHP-OOPS-Intro)
