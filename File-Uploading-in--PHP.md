@@ -25,3 +25,42 @@ There is one global PHP variable called $_FILES. This variable is an associate d
 * $_FILES['file']['size'] − the size in bytes of the uploaded file.
 * $_FILES['file']['type'] − the MIME type of the uploaded file.
 * $_FILES['file']['error'] − the error code associated with this file upload.
+
+
+### Check if File Already Exists
+
+Now we can add some restrictions.
+
+First, we will check if the file already exists in the "uploads" folder. If it does, an error message is displayed, and $uploadOk is set to 0:
+```php
+// Check if file already exists
+if (file_exists($target_file)) {
+  echo "Sorry, file already exists.";
+  $uploadOk = 0;
+}
+```
+
+### Limit File Size
+
+The file input field in our HTML form above is named "fileToUpload".
+
+Now, we want to check the size of the file. If the file is larger than 500KB, an error message is displayed, and $uploadOk is set to 0:
+```php
+// Check file size
+if ($_FILES["fileToUpload"]["size"] > 500000) {
+  echo "Sorry, your file is too large.";
+  $uploadOk = 0;
+}
+```
+
+### Limit File Type
+
+The code below only allows users to upload JPG, JPEG, PNG, and GIF files. All other file types gives an error message before setting $uploadOk to 0:
+```php
+// Allow certain file formats
+if($imageFileType != "jpg" && $imageFileType != "png" && $imageFileType != "jpeg"
+&& $imageFileType != "gif" ) {
+  echo "Sorry, only JPG, JPEG, PNG & GIF files are allowed.";
+  $uploadOk = 0;
+}
+```
