@@ -66,3 +66,20 @@ So here are the steps required to read a file with PHP.
 
 A new file can be written or text can be appended to an existing file using the PHP fwrite() function. This function requires two arguments specifying a file pointer and the string of data that is to be written. Optionally a third integer argument can be included to specify the length of the data to write. If the third argument is included, writing would will stop after the specified length has been reached.
 
+
+### PHP Filesystem Functions
+
+The following table provides the overview of some other useful PHP filesystem functions that can be used for reading and writing the files dynamically.
+
+**Functions**
+
+fgetc()	  -        Reads a single character at a time.
+fgets()   -	   Reads a single line at a time.
+fgetcsv() -	   Reads a line of comma-separated values.
+filetype()-	   Returns the type of the file.
+feof()	  -        Checks whether the end of the file has been reached.
+is_file() -        Checks whether the file is a regular file.
+is_dir()  -	   Checks whether the file is a directory.
+is_executable() -  Checks whether the file is executable.
+realpath() -	   Returns canonicalized absolute pathname.
+rmdir()	     -     Removes an empty directory.
