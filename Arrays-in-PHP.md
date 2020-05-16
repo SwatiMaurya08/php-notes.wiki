@@ -12,6 +12,12 @@ There are three different kind of arrays and each array value is accessed using 
 
 **NOTE **− Built-in array functions is given in function reference PHP Array Functions
 
+### Indexed Arrays
+
+An indexed or numeric array stores each array element with a numeric index. 
+
+**Note:** In an indexed or numeric array, the indexes are automatically assigned and start with 0, and the values can be any data type.
+
 ### Associative Arrays
 
 The associative arrays are very similar to numeric arrays in term of functionality but they are different in terms of their index. Associative array will have their index as string so that you can establish a strong association between key and values.
