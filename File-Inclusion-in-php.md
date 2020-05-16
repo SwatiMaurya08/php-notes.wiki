@@ -73,13 +73,13 @@ The following table provides the overview of some other useful PHP filesystem fu
 
 **Functions**
 
-fgetc()	  -        Reads a single character at a time.
-fgets()   -	   Reads a single line at a time.
-fgetcsv() -	   Reads a line of comma-separated values.
-filetype()-	   Returns the type of the file.
-feof()	  -        Checks whether the end of the file has been reached.
-is_file() -        Checks whether the file is a regular file.
-is_dir()  -	   Checks whether the file is a directory.
-is_executable() -  Checks whether the file is executable.
-realpath() -	   Returns canonicalized absolute pathname.
-rmdir()	     -     Removes an empty directory.
+* fgetc()	  -        Reads a single character at a time.
+* fgets()   -	   Reads a single line at a time.
+* fgetcsv() -	   Reads a line of comma-separated values.
+* filetype()-	   Returns the type of the file.
+* feof()	  -        Checks whether the end of the file has been reached.
+* is_file() -        Checks whether the file is a regular file.
+* is_dir()  -	   Checks whether the file is a directory.
+* is_executable() -  Checks whether the file is executable.
+* realpath() -	   Returns canonicalized absolute pathname.
+* rmdir()	     -     Removes an empty directory.
