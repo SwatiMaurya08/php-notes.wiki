@@ -14,4 +14,4 @@
 14. [File Uploading](https://github.com/SwatiMaurya08/php-notes/wiki/File-Uploading-in--PHP) 
 15. [Cookies and Sessions](https://github.com/SwatiMaurya08/php-notes/wiki/Cookies-and-Sessions-in-php)
 16. [Date and Time](https://github.com/SwatiMaurya08/php-notes/wiki/PHP-Date-and-Time) 
-17. 
+17. [Parsing Directories](https://github.com/SwatiMaurya08/php-notes/wiki/PHP-Parsing-Directories)
