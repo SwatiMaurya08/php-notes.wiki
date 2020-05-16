@@ -12,3 +12,4 @@
 12. [Form Handling](https://github.com/SwatiMaurya08/php-notes/wiki/PHP-Form-Handling)
 13. [PHP OOPs](https://github.com/SwatiMaurya08/php-notes/wiki/PHP-OOPS-Intro)
 14. [File Uploading](https://github.com/SwatiMaurya08/php-notes/wiki/File-Uploading-in--PHP) 
+15. [Cookies and Sessions](https://github.com/SwatiMaurya08/php-notes/wiki/Cookies-and-Sessions-in-php)
