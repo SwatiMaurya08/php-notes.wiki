@@ -51,7 +51,7 @@ echo json_encode($cars);
 ```
 **OUTPUT:** `["Volvo","BMW","Toyota"]`
 
-### You can also force `json_encode()` function to return an PHP indexed array as JSON object by using the `JSON_FORCE_OBJECT` option, as shown in the example below:
+You can also force `json_encode()` function to return an PHP indexed array as JSON object by using the `JSON_FORCE_OBJECT` option, as shown in the example below:
 
 Example: 
 ```php 
