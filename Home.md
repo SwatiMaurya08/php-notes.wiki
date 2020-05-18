@@ -15,3 +15,4 @@
 15. [Cookies and Sessions](https://github.com/SwatiMaurya08/php-notes/wiki/Cookies-and-Sessions-in-php)
 16. [Date and Time](https://github.com/SwatiMaurya08/php-notes/wiki/PHP-Date-and-Time) 
 17. [Parsing Directories](https://github.com/SwatiMaurya08/php-notes/wiki/PHP-Parsing-Directories)
+18. [Magic Constant](https://github.com/SwatiMaurya08/php-notes/wiki/Magic-Constant-PHP)
