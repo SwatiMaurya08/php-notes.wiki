@@ -43,3 +43,12 @@ $pdo = new PDO("mysql:host=hostname;dbname=database", "username", "password");
 
 The hostname parameter in the above syntax specify the host name (e.g. localhost), or IP address of the MySQL server, whereas the username and password parameters specifies the credentials to access MySQL server, and the database parameter, if provided will specify the default MySQL database to be used when performing queries.
 
+
+### PHP MySQL Create Database
+
+**Creating MySQL Database Using PHP**
+
+Before saving or accessing the data, we need to create a database first. The CREATE DATABASE statement is used to create a new database in MySQL.
+
+Let's make a SQL query using the CREATE DATABASE statement, after that we will execute this SQL query through passing it to the PHP `mysqli_query()` function to finally create our database. 
+
