@@ -1,1 +1,44 @@
 ## PHP and MySQL Database
+
+### PHP MySQL Introduction
+
+**What is MySQL**
+
+MySQL is one of the most popular relational database system being used on the Web today. It is freely available and easy to install.
+
+MySQL database stores data into tables like other relational database. A table is a collection of related data, and it is divided into rows and columns.
+
+**Talking to MySQL Databases with SQL**
+
+SQL, the Structured Query Language, is a simple, standardized language for communicating with relational databases like MySQL. With SQL you can perform any database-related task, such as creating databases and tables, saving data in database tables, query a database for specific records, deleting and updating data in databases.
+
+### PHP Connect to MySQL Server
+
+**Ways of Connecting to MySQL through PHP**
+
+In order to store or access the data inside a MySQL database, you first need to connect to the MySQL database server. PHP offers two different ways to connect to MySQL server: `MySQLi` (Improved MySQL) and `PDO` (PHP Data Objects) extensions.
+
+While the `PDO` extension is more portable and supports more than twelve different databases, `MySQLi` extension as the name suggests supports MySQL database only. `MySQLi` extension however provides an easier way to connect to, and execute queries on, a MySQL database server. Both `PDO` and `MySQLi` offer an object-oriented API, but `MySQLi` also offers a procedural API which is relatively easy for beginners to understand.
+
+
+**Connecting to MySQL Database Server**
+
+In PHP you can easily do this using the `mysqli_connect()` function. All communication between PHP and the MySQL database server takes place through this connection. Here're the basic syntaxes for connecting to MySQL using MySQLi and PDO extensions:
+
+
+1. Syntax: MySQLi, Procedural way
+```php
+$link = mysqli_connect("hostname", "username", "password", "database");
+```
+
+2. Syntax: MySQLi, Object Oriented way
+```php
+$mysqli = new mysqli("hostname", "username", "password", "database");
+```
+
+3. Syntax: PHP Data Objects (PDO) way
+```php
+$pdo = new PDO("mysql:host=hostname;dbname=database", "username", "password");
+```
+
+
