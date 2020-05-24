@@ -18,3 +18,4 @@
 18. [Magic Constant](https://github.com/SwatiMaurya08/php-notes/wiki/Magic-Constant-PHP)
 19. [JSON PHP](https://github.com/SwatiMaurya08/php-notes/wiki/JSON-PHP)
 20. [Regular Expressions](https://github.com/SwatiMaurya08/php-notes/wiki/PHP-Regular-Expressions)
+21. [PHP Filters](https://github.com/SwatiMaurya08/php-notes/wiki/PHP-Filters)
