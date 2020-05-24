@@ -41,4 +41,5 @@ $mysqli = new mysqli("hostname", "username", "password", "database");
 $pdo = new PDO("mysql:host=hostname;dbname=database", "username", "password");
 ```
 
+The hostname parameter in the above syntax specify the host name (e.g. localhost), or IP address of the MySQL server, whereas the username and password parameters specifies the credentials to access MySQL server, and the database parameter, if provided will specify the default MySQL database to be used when performing queries.
 
