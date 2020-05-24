@@ -19,3 +19,4 @@
 19. [JSON PHP](https://github.com/SwatiMaurya08/php-notes/wiki/JSON-PHP)
 20. [Regular Expressions](https://github.com/SwatiMaurya08/php-notes/wiki/PHP-Regular-Expressions)
 21. [PHP Filters](https://github.com/SwatiMaurya08/php-notes/wiki/PHP-Filters)
+22. [PHP and MySQL Database](https://github.com/SwatiMaurya08/php-notes/wiki/PHP-and-MySQL-Database)
