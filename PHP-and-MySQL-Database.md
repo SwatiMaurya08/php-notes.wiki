@@ -52,3 +52,10 @@ Before saving or accessing the data, we need to create a database first. The CRE
 
 Let's make a SQL query using the CREATE DATABASE statement, after that we will execute this SQL query through passing it to the PHP `mysqli_query()` function to finally create our database. 
 
+
+### PHP MySQL Create Tables
+
+**Creating Tables inside MySQL Database Using PHP**
+
+
+
