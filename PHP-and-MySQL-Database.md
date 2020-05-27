@@ -57,5 +57,20 @@ Let's make a SQL query using the CREATE DATABASE statement, after that we will e
 
 **Creating Tables inside MySQL Database Using PHP**
 
+A table organizes the information into rows and columns.
 
+The SQL CREATE TABLE statement is used to create a table in database.
 
+Let's make a SQL query using the CREATE TABLE statement, after that we will execute this SQL query through passing it to the PHP mysqli_query() function to finally create our table.
+
+### PHP MySQL INSERT Query
+
+**Inserting Data into a MySQL Database Table**
+
+The INSERT INTO statement is used to insert new rows in a database table.
+
+Let's make a SQL query using the INSERT INTO statement with appropriate values, after that we will execute this insert query through passing it to the PHP mysqli_query() function to insert data in table.
+
+**Inserting Multiple Rows into a Table**
+
+You can also insert multiple rows into a table with a single insert query at once. To do this, include multiple lists of column values within the INSERT INTO statement, where column values for each row must be enclosed within parentheses and separated by a comma.
