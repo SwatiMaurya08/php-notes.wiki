@@ -108,3 +108,47 @@ Prepared statements is very useful, particularly in situations when you execute 
 * It also minimize bandwidth usage, since upon every execution only the placeholder values need to be transmitted to the database server instead of the complete SQL statement.
 * Prepared statements also provide strong protection against SQL injection, because parameter values are not embedded directly inside the SQL query string.
 * The parameter values are sent to the database server separately from the query using a different protocol and thus cannot interfere with it. The server uses these values directly at the point of execution, after the statement template is parsed.
+
+
+```php
+// Prepare an insert statement
+$sql = "INSERT INTO persons (first_name, last_name, email) VALUES (?, ?, ?)";
+ 
+if($stmt = mysqli_prepare($link, $sql)){
+    // Bind variables to the prepared statement as parameters
+    mysqli_stmt_bind_param($stmt, "sss", $first_name, $last_name, $email);
+    
+    /* Set the parameters values and execute
+    the statement again to insert another row */
+    $first_name = "Hermione";
+    $last_name = "Granger";
+    $email = "hermionegranger@mail.com";
+    mysqli_stmt_execute($stmt);
+    
+    /* Set the parameters values and execute
+    the statement to insert a row */
+    $first_name = "Ron";
+    $last_name = "Weasley";
+    $email = "ronweasley@mail.com";
+    mysqli_stmt_execute($stmt);
+    
+    echo "Records inserted successfully.";
+} else{
+    echo "ERROR: Could not prepare query: $sql. " . mysqli_error($link);
+}
+```
+
+**Explanation of Code (Procedural style)**
+[
+Inside the SQL INSERT statement of the example above, the question marks is used as the placeholders for the first_name, last_name, email fields values.
+
+The `mysqli_stmt_bind_param()` bind variables to the placeholders (?) in the SQL statement template. The placeholders (?) will be replaced by the actual values held in the variables at the time of execution. The type definition string provided as second argument i.e. the "sss" string specifies that the data type of each bind variable is string.
+
+The type definition string specify the data types of the corresponding bind variables and contains one or more of the following four characters:
+
+* b — binary (such as image, PDF file, etc.)
+* d — double (floating point number)
+* i — integer (whole number)
+* s — string (text)
+
+The number of bind variables and the number of characters in type definition string must match the number of placeholders in the SQL statement template.
