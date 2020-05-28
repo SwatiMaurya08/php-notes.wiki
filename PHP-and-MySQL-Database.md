@@ -101,3 +101,10 @@ The prepared statement execution consists of two stages: prepare and execute.
 
 Prepared statements is very useful, particularly in situations when you execute a particular statement multiple times with different values, for example, a series of INSERT statements.
 
+
+**Advantages of Using Prepared Statements**
+
+* A prepared statement can execute the same statement repeatedly with high efficiency, because the statement is parsed only once again, while it can be executed multiple times.
+* It also minimize bandwidth usage, since upon every execution only the placeholder values need to be transmitted to the database server instead of the complete SQL statement.
+* Prepared statements also provide strong protection against SQL injection, because parameter values are not embedded directly inside the SQL query string.
+* The parameter values are sent to the database server separately from the query using a different protocol and thus cannot interfere with it. The server uses these values directly at the point of execution, after the statement template is parsed.
