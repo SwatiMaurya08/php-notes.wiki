@@ -74,3 +74,30 @@ Let's make a SQL query using the INSERT INTO statement with appropriate values, 
 **Inserting Multiple Rows into a Table**
 
 You can also insert multiple rows into a table with a single insert query at once. To do this, include multiple lists of column values within the INSERT INTO statement, where column values for each row must be enclosed within parentheses and separated by a comma.
+
+
+### PHP MySQL Prepared Statements
+
+**What is Prepared Statement**
+
+A prepared statement (also known as parameterized statement) is simply a SQL query template containing placeholder instead of the actual parameter values. These placeholders will be replaced by the actual values at the time of execution of the statement.
+
+MySQLi supports the use of anonymous positional placeholder (?), as shown below:
+```php
+INSERT INTO persons (first_name, last_name, email) VALUES (?, ?, ?);
+```
+
+While, PDO supports both anonymous positional placeholder (?), as well as the named placeholders. A named placeholder begins with a colon (:) followed by an identifier, like this:
+```php
+INSERT INTO persons (first_name, last_name, email)
+VALUES (:first_name, :last_name, :email);
+```
+
+The prepared statement execution consists of two stages: prepare and execute.
+
+* **Prepare** — At the prepare stage a SQL statement template is created and sent to the database server. The server parses the statement template, performs a syntax check and query optimization, and stores it for later use.
+
+* **Execute** — During execute the parameter values are sent to the server. The server creates a statement from the statement template and these values to execute it.
+
+Prepared statements is very useful, particularly in situations when you execute a particular statement multiple times with different values, for example, a series of INSERT statements.
+
