@@ -153,3 +153,65 @@ The type definition string specify the data types of the corresponding bind vari
 * s — string (text)
 
 The number of bind variables and the number of characters in type definition string must match the number of placeholders in the SQL statement template.
+
+
+### PHP MySQL Last Inserted ID
+
+**How to Get the ID of Last Inserted Row**
+
+In the PHP MySQL insert chapter you've learnt MySQL automatically generate an unique ID for the `AUTO_INCREMENT` column each time you insert a new record or row into the table. However, there are certain situations when you need that automatically generated ID to insert it into a second table. In these situations you can use the PHP `mysqli_insert_id()` function to retrieve the most recently generated ID.
+
+```php
+// Attempt insert query execution
+$sql = "INSERT INTO persons (first_name, last_name, email) VALUES ('Ron', 'Weasley', 'ronweasley@mail.com')";
+if(mysqli_query($link, $sql)){
+    // Obtain last inserted id
+    $last_id = mysqli_insert_id($link);
+    echo "Records inserted successfully. Last inserted ID is: " . $last_id;
+} else{
+    echo "ERROR: Could not able to execute $sql. " . mysqli_error($link);
+}
+```
+
+### PHP MySQL SELECT Query
+
+**Selecting Data From Database Tables**
+
+So far you have learnt how to create database and table as well as inserting data. Now it's time to retrieve data what have inserted in the preceding tutorial. The SQL SELECT statement is used to select the records from database tables. Its basic syntax is as follows:
+
+```php
+SELECT column1_name, column2_name, columnN_name FROM table_name;
+``
+
+```php
+// Attempt select query execution
+$sql = "SELECT * FROM persons";
+if($result = mysqli_query($link, $sql)){
+    if(mysqli_num_rows($result) > 0){
+        echo "<table>";
+            echo "<tr>";
+                echo "<th>id</th>";
+                echo "<th>first_name</th>";
+                echo "<th>last_name</th>";
+                echo "<th>email</th>";
+            echo "</tr>";
+        while($row = mysqli_fetch_array($result)){
+            echo "<tr>";
+                echo "<td>" . $row['id'] . "</td>";
+                echo "<td>" . $row['first_name'] . "</td>";
+                echo "<td>" . $row['last_name'] . "</td>";
+                echo "<td>" . $row['email'] . "</td>";
+            echo "</tr>";
+        }
+        echo "</table>";
+        // Free result set
+        mysqli_free_result($result);
+    } else{
+        echo "No records matching your query were found.";
+    }
+```
+
+Explanation of Code (Procedural style)
+In the example above, the data returned by the mysqli_query() function is stored in the $result variable. Each time mysqli_fetch_array() is invoked, it returns the next row from the result set as an array. The while loop is used to loops through all the rows in the result set. Finally the value of individual field can be accessed from the row either by passing the field index or field name to the $row variable like $row['id'] or $row[0], $row['first_name'] or $row[1], $row['last_name'] or $row[2], and $row['email'] or $row[3].
+
+If you want to use the for loop you can obtain the loop counter value or the number of rows returned by the query by passing the $result variable to the mysqli_num_rows() function. This loop counter value determines how many times the loop should run.
