@@ -224,3 +224,13 @@ If you want to use the for loop you can obtain the loop counter value or the num
 * `mysqli_free_result()` - The mysqli_free_result() function frees the memory associated with the result.
 
 
+### PHP MySQL WHERE Clause
+
+**Filtering the Records**
+
+The WHERE clause is used to extract only those records that fulfill a specified condition.
+
+The basic syntax of the WHERE clause can be given with:
+```php
+SELECT column_name(s) FROM table_name WHERE column_name operator value
+```
