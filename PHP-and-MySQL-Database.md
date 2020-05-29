@@ -234,3 +234,37 @@ The basic syntax of the WHERE clause can be given with:
 ```php
 SELECT column_name(s) FROM table_name WHERE column_name operator value
 ```
+
+### PHP MySQL LIMIT Clause
+
+**Limiting Result Sets**
+
+The LIMIT clause is used to constrain the number of rows returned by the SELECT statement. This feature is very helpful for optimizing the page loading time as well as to enhance the readability of a website. For example you can divide the large number of records in multiple pages using pagination, where limited number of records will be loaded on every page from the database when a user request for that page by clicking on pagination link.
+
+The basic syntax of the LIMIT clause can be given with:
+```php
+SELECT column_name(s) FROM table_name LIMIT row_offset, row_count;
+```
+
+The LIMIT clause accepts one or two parameters which must be a nonnegative integer:
+
+* When two parameters are specified, the first parameter specifies the offset of the first row to return i.e. the starting point, whereas the second parameter specifies the number of rows to return. The offset of the first row is 0 (not 1).
+* Whereas, when only one parameter is given, it specifies the maximum number of rows to return from the beginning of the result set.
+
+### PHP MySQL ORDER BY Clause
+
+**Ordering the Result Set**
+
+The ORDER BY clause can be used in conjugation with the SELECT statement to see the data from a table ordered by a specific field. The ORDER BY clause lets you define the field name to sort against and the sort direction either ascending or descending.
+
+The basic syntax of this clause can be given with:
+```php
+SELECT column_name(s) FROM table_name ORDER BY column_name(s) ASC|DESC
+```
+
+NOTE: By default the ORDER BY clause sort the results in ascending order. If you want to sort the records in a descending order, you can use the DESC keyword.
+
+
+### PHP MySQL UPDATE Query
+
+**Updating Database Table Data**
