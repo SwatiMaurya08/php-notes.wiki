@@ -139,10 +139,11 @@ if($stmt = mysqli_prepare($link, $sql)){
 ```
 
 **Explanation of Code (Procedural style)**
-[
+
+
 Inside the SQL INSERT statement of the example above, the question marks is used as the placeholders for the first_name, last_name, email fields values.
 
-The `mysqli_stmt_bind_param()` bind variables to the placeholders (?) in the SQL statement template. The placeholders (?) will be replaced by the actual values held in the variables at the time of execution. The type definition string provided as second argument i.e. the "sss" string specifies that the data type of each bind variable is string.
+The `mysqli_stmt_bind_param()` bind variables to the placeholders (`?`) in the SQL statement template. The placeholders (`?`) will be replaced by the actual values held in the variables at the time of execution. The type definition string provided as second argument i.e. the `"sss"` string specifies that the data type of each bind variable is string.
 
 The type definition string specify the data types of the corresponding bind variables and contains one or more of the following four characters:
 
