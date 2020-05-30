@@ -15,3 +15,9 @@ Validation means check the input submitted by the user. There are two types of v
 * **Client-Side Validation** − Validation is performed on the client machine web browsers.
 
 * **Server Side Validation** − After submitted by data, The data has sent to a server and perform validation checks in server machine.
+
+
+**What is the htmlspecialchars() function?**
+
+The `htmlspecialchars()` function converts special characters to HTML entities. This means that it will replace HTML characters like `<` and `>` with `&lt;` and `&gt;`. This prevents attackers from exploiting the code by injecting HTML or Javascript code (Cross-site Scripting attacks) in forms.
+
