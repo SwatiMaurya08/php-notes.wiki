@@ -268,3 +268,10 @@ NOTE: By default the ORDER BY clause sort the results in ascending order. If you
 ### PHP MySQL UPDATE Query
 
 **Updating Database Table Data**
+
+The UPDATE statement is used to change or modify the existing records in a database table. This statement is typically used in conjugation with the WHERE clause to apply the changes to only those records that matches specific criteria.
+
+The basic syntax of the UPDATE statement can be given with:
+```php
+UPDATE table_name SET column1=value, column2=value2,... WHERE column_name=some_value
+```
