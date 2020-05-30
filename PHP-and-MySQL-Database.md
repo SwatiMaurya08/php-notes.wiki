@@ -275,3 +275,15 @@ The basic syntax of the UPDATE statement can be given with:
 ```php
 UPDATE table_name SET column1=value, column2=value2,... WHERE column_name=some_value
 ```
+
+### PHP MySQL DELETE Query
+
+**Deleting Database Table Data**
+
+Just as you insert records into tables, you can delete records from a table using the SQL DELETE statement. It is typically used in conjugation with the WHERE clause to delete only those records that matches specific criteria or condition.
+
+The basic syntax of the DELETE statement can be given with:
+```php
+DELETE FROM table_name WHERE column_name=some_value
+```
+
