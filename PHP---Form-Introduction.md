@@ -21,3 +21,13 @@ Validation means check the input submitted by the user. There are two types of v
 
 The `htmlspecialchars()` function converts special characters to HTML entities. This means that it will replace HTML characters like `<` and `>` with `&lt;` and `&gt;`. This prevents attackers from exploiting the code by injecting HTML or Javascript code (Cross-site Scripting attacks) in forms.
 
+
+**When and why we are using forms?**
+
+* Forms come in handy when developing flexible and dynamic applications that accept user input.
+* Forms can be used to edit already existing data from the database.
+
+
+
+
+
